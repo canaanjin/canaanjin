@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I’m Canaan 👋
 
-<!--
-**canaanjin/canaanjin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer · Mobile, web & backend**
 
-Here are some ideas to get you started:
+I build Flutter apps, web interfaces, and the services that connect them. I like working on the parts users notice when they break: video playback, responsive interfaces, and keeping data in sync across screens.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+
+| Area | Tools |
+| :--- | :--- |
+| **Mobile & cross-platform** | Flutter, Dart, UniApp, Android, iOS, Flutter Web |
+| **Web & interfaces** | TypeScript, JavaScript, Vue 3, Nuxt, Angular, Element Plus, Tailwind CSS |
+| **Backend & data** | Java, Spring Boot, MyBatis, .NET Core, MySQL, REST, gRPC |
+| **Visualization & delivery** | CesiumJS, Mars3D, Three.js, ECharts, Docker, Git |
+
+### Work I enjoy
+
+- **Video on mobile and web:** playback progress, continuous playback, caching, and handling poor network connections.
+- **Web apps and mini programs:** reusable UI, dynamic forms, and flows that stay consistent from the frontend to the API.
+- **Interactive 3D and dashboards:** bringing maps, live data, and 3D scenes together in interfaces people can use.
+
+### Open source
+
+I’m starting with the tools I already use, especially Flutter and Vue. I look for bugs I can reproduce, fixes I can test, and docs that would have saved me time as a user.
